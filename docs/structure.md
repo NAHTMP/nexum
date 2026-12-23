@@ -114,4 +114,4 @@ children and leaves.
 | BST insertion/search, average | O(log t) | O(log t) call stack |
 | BST insertion/search, worst | O(t) | O(t) call stack |
 | Composite traversal | O(n + T) | O(n + T) visited set |
-| Validation | O(|V| + |E|) | O(|V|) |
+| Validation | O(\|V\| + \|E\|) | O(\|V\|) |

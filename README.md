@@ -121,4 +121,4 @@ screen dimensions.
 
 ## License
 
-License pending approval.
+MIT License. See [LICENSE](LICENSE).
